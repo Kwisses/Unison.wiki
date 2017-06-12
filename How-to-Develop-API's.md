@@ -67,4 +67,4 @@ Unison uses strict object-oriented programming for implementing API's. Therefore
 
 7. Submit a pull request with details about what the API does and wait for approval.
 
-For more information regarding the format of custom API's, check out Unison's chrome_api.py file located in the programs "apis" directory.
+For more information regarding the format of custom API's, check out Unison's [chrome_api.py](https://github.com/Kwistech/Unison/blob/master/apis/chrome_api.py) file located in the programs "apis" directory.
