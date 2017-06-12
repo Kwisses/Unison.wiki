@@ -6,13 +6,13 @@ Unison uses strict object-oriented programming for implementing modules. Therefo
 
     Example: 
 
-        `itunes_controller.py`
+        itunes_controller.py
 
 2. Create a class with the name of your module that inherits the Module class and any other classes it inherits (E.g. custom-made API's) and initialize them.
 
     Example: 
 
-        `class iTunesController(Module): `
+        class iTunesController(Module): 
 
 3. Initialize your class and the Module class by passing the name of your module and the verbs that will be associated with calling it. **Make sure your verbs are not already taken by other modules or else it will not work!**
 
