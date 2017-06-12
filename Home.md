@@ -62,13 +62,13 @@ The `keyword` is the word that the program uses to verify the audio. The `verb` 
 
 Upon keyword recognition, Unison will process what it has been commanded to do. To quit the program, simply say "unison terminate" and the program will terminate.
 
-**In order to launch files and programs, a user must copy said files and programs into the "Unison Desktop" directory (created at runtime). Note that to launch programs, a copy of the programs .exe file must be present in this folder. Also, it is a good idea to rename the files and programs in this directory to names that can be said easily.**
+**In order to launch files and programs, a user must copy said files and programs into the "Unison Desktop" directory (created at runtime and can be found on the user's desktop). Note that to launch programs, a copy of the programs .exe file must be present in this folder. Also, it is a good idea to rename the files and programs in this directory to names that can be said easily.**
 
     Example:
         
         wmplayer.exe --> windows media player.exe
 
-*Note: A complete list of verb/noun usage is available in the project's Wiki.*
+*Note: A complete list of verb/noun usage is available in the [project's Wiki (under List of Verbs and Nouns)](https://github.com/Kwistech/Unison/wiki/List-of-Verbs-and-Nouns).*
 
 ## Tests
 To run all of the available program tests, run `all_tests.py` located in the projects 'tests' directory. To run one test at a time, simply open the test file you would like to run (Ex. `input_test.py`, `output_test.py`, `dependencies_test.py`), and run that file.
@@ -106,7 +106,7 @@ Example output from `all_tests.py`:
 
 ## Contributors
 
-If you would like to contribute to Unison, feel free to fork the repository, develop API's and modules, and submit pull requests. Instructions on how to develop API's and modules can be found in the project's Wiki. Please note and adhere to the repository's licence as it best reflects the aim of the project. We are currently seeking contributors to add additional API's and modules to the program. 
+If you would like to contribute to Unison, feel free to fork the repository, develop API's and modules, and submit pull requests. Instructions on how to develop API's and modules can be found in the [project's wiki for developing API's](https://github.com/Kwistech/Unison/wiki/How-to-Develop-API's) and the [project's wiki for developing modules](https://github.com/Kwistech/Unison/wiki/How-to-Develop-Modules). Please note and adhere to the repository's licence as it best reflects the aim of the project. We are currently seeking contributors to add additional API's and modules to the program. 
 
 ## Licence
 
